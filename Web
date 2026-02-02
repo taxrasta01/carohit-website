@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rohit Aggarwal & Associates | Chartered Accountants</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Rohit Aggarwal & Associates</h1>
+    <p>Chartered Accountants</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Your Trusted Tax Partner</h2>
+    <p>Income Tax • GST • Audits • Startup Advisory</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Rohit Aggarwal & Associates</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About Us</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>About Us</h1>
+  <p>Rohit Aggarwal & Associates is a professional CA firm providing taxation, GST, audit and advisory services.</p>
+  <a href="index.html">Back to Home</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Services</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Our Services</h1>
+  <ul>
+    <li>Income Tax Filing & Advisory</li>
+    <li>GST Registration & Returns</li>
+    <li>Audits & Compliance</li>
+    <li>Startup & MSME Advisory</li>
+  </ul>
+  <a href="index.html">Back to Home</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Blog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Blog</h1>
+  <p>Tax updates and compliance insights coming soon.</p>
+  <a href="index.html">Back to Home</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Contact Us</h1>
+  <p>Email: taxrasta01@gmail.com</p>
+  <p>Phone: +91 9818016908</p>
+  <a href="index.html">Back to Home</a>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f9f9f9;
+}
+
+header {
+  background: #003366;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+section {
+  margin-top: 30px;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 14px;
+}
